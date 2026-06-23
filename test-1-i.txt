@@ -1,0 +1,8 @@
+COMMENT: no trades can occur because all buy prices are lower than all sell prices. So, all traders should have 0 shares bought, 0 sold, and $0 net transfer.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+5 BUY T0 S0 $50 #10
+6 SELL T1 S0 $60 #10
+7 BUY T0 S0 $40 #10
+8 SELL T1 S0 $70 #10

@@ -1,0 +1,6 @@
+COMMENT: Tests if the time traveler can find a profit where the buy time is LATER than the sell time. The best profit is buying at time 15 for $5 and selling at time 10 for $100. For the -t option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+10 BUY T0 S0 $100 #10
+15 SELL T1 S0 $5 #10

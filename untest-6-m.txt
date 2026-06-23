@@ -1,0 +1,10 @@
+COMMENT: Tests if trade prices are cleared after each median report for the -m option. Time 10 median should be 55. Time 12 median should be 100, not based on previous trades.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+10 BUY T0 S0 $50 #10
+10 SELL T1 S0 $50 #10
+10 BUY T0 S0 $60 #10
+10 SELL T1 S0 $60 #10
+12 BUY T0 S0 $100 #5
+12 SELL T1 S0 $100 #5

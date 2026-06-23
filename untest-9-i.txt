@@ -1,0 +1,8 @@
+COMMENT: Tests trader info with a trader buying and selling the same stock, and includes an inactive trader (T2) to check for zero-value outputs for the -i option.
+MODE: TL
+NUM_TRADERS: 3
+NUM_STOCKS: 1
+5 BUY T0 S0 $22 #10
+6 SELL T1 S0 $20 #10
+10 SELL T0 S0 $25 #5
+11 BUY T1 S0 $26 #5

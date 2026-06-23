@@ -1,0 +1,8 @@
+COMMENT: Multiple buyers and sellers place orders at the exact same time and price. This forces the matching engine to rely solely on the order_id as the tie-breaker. For the -v option.
+MODE: TL
+NUM_TRADERS: 4
+NUM_STOCKS: 1
+10 BUY T0 S0 $50 #5
+10 BUY T1 S0 $50 #5
+10 SELL T2 S0 $50 #5
+10 SELL T3 S0 $50 #5

@@ -1,0 +1,7 @@
+COMMENT: Tests the rule that a trader cannot trade with themself. T0's buy and sell orders are the best match, but should be skipped. T0 should trade with T1 instead. For the -v option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+10 BUY T0 S0 $100 #10
+10 SELL T0 S0 $90 #10
+11 SELL T1 S0 $95 #10

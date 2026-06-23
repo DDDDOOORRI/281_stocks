@@ -1,0 +1,8 @@
+COMMENT: Multiple trades across different stocks to test correct aggregation for the --trader_info (-i) option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 2
+1 BUY T0 S0 $22 #10
+2 SELL T1 S0 $20 #10
+3 SELL T0 S1 $30 #5
+4 BUY T1 S1 $32 #5

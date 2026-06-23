@@ -1,0 +1,9 @@
+COMMENT: Tests if the time traveler logic correctly finds the best profit when the price dips low before rising high. The lowest price (buy @ $5) occurs after an initial higher price. For the -t option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+1 SELL T0 S0 $50 #10
+2 BUY T1 S0 $40 #10
+3 SELL T0 S0 $5 #10
+4 BUY T1 S0 $100 #10
+5 SELL T0 S0 $20 #10

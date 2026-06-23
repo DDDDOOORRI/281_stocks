@@ -1,0 +1,31 @@
+COMMENT: Tests the matching engine when one side of the order book is completely wiped out. A single large BUY order from T0 should consume all four smaller SELL orders. This stresses the matching loop's termination condition when a priority queue becomes empty. For the -v option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 5
+0 BUY T0 S0 $50 #5
+0 SELL T1 S0 $50 #5
+1 BUY T0 S0 $50 #5
+1 SELL T1 S0 $50 #5
+2 BUY T0 S0 $50 #5
+2 SELL T1 S0 $50 #5
+3 SELL T0 S1 $50 #5
+3 BUY T1 S1 $50 #5
+4 BUY T1 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+4 SELL T0 S2 $50 #5
+5 BUY T1 S3 $50 #5
+5 SELL T0 S3 $50 #5
+5 SELL T0 S3 $50 #5
+5 SELL T0 S3 $75 #5
+6 BUY T1 S4 $50 #5
+6 SELL T0 S4 $50 #5
+6 BUY T1 S4 $55 #5
+6 SELL T1 S4 $40 #5
+6 SELL T1 S4 $10 #5
+7 SELL T0 S4 $1 #5

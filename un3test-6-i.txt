@@ -1,0 +1,8 @@
+COMMENT: A single large buy order from T0 is filled by three smaller sell orders from T1. This tests the accumulation of shares and net transfer in the case of multiple partial fills against one order. For the -i option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+10 BUY T0 S0 $100 #30
+11 SELL T1 S0 $95 #10
+12 SELL T1 S0 $96 #10
+13 SELL T1 S0 $97 #10

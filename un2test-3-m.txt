@@ -1,0 +1,13 @@
+COMMENT: Tests median calculation when many trades occur at the same price. This can be an edge case for sorting/selection algorithms. For the -m option. Expected Median at time 10 is 50.
+MODE: TL
+NUM_TRADERS: 4
+NUM_STOCKS: 1
+10 BUY T0 S0 $50 #1
+10 SELL T1 S0 $50 #1
+10 BUY T2 S0 $50 #1
+10 SELL T3 S0 $50 #1
+10 BUY T0 S0 $10 #1
+10 SELL T1 S0 $10 #1
+10 BUY T2 S0 $90 #1
+10 SELL T3 S0 $90 #1
+11 BUY T0 S0 $1 #1

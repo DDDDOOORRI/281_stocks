@@ -1,0 +1,13 @@
+COMMENT: Four trades at the same timestamp. Tests median for an even-sized set of trades (10, 20, 30, 40) for the -m option. Expected Median: (20+30)/2 = 25.
+MODE: TL
+NUM_TRADERS: 4
+NUM_STOCKS: 1
+5 BUY T0 S0 $10 #1
+5 SELL T1 S0 $10 #1
+5 BUY T2 S0 $20 #1
+5 SELL T3 S0 $20 #1
+5 BUY T0 S0 $30 #1
+5 SELL T1 S0 $30 #1
+5 BUY T2 S0 $40 #1
+5 SELL T3 S0 $40 #1
+6 BUY T0 S0 $1 #1

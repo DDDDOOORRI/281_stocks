@@ -1,0 +1,6 @@
+COMMENT: A clear, simple case for the --time_travelers (-t) option. Buy at time 5 for $10, Sell at time 10 for $100.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+5 SELL T0 S0 $10 #10
+10 BUY T1 S0 $100 #10

@@ -1,0 +1,9 @@
+COMMENT: Tests time traveler with multiple valid pairs at same profit (zero), tie-breaking by earliest timestamps. For the -t option.
+MODE: TL
+NUM_TRADERS: 3
+NUM_STOCKS: 2
+0 SELL T0 S0 $50 #10
+1 SELL T1 S0 $50 #10
+2 BUY T2 S0 $50 #10
+3 SELL T0 S1 $100 #5
+4 BUY T1 S1 $90 #5

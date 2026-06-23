@@ -1,0 +1,8 @@
+COMMENT: Tests the case where no profit is possible because prices only decrease. For the -t option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+1 SELL T0 S0 $100 #10
+2 BUY T1 S0 $90 #10
+3 SELL T0 S0 $80 #10
+4 BUY T1 S0 $70 #10

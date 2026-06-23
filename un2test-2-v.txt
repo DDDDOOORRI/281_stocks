@@ -1,0 +1,6 @@
+COMMENT: A large sell order is partially filled. Tests if the remainder of the sell order stays on the book. For the -v option.
+MODE: TL
+NUM_TRADERS: 2
+NUM_STOCKS: 1
+5 SELL T1 S0 $99 #25
+10 BUY T0 S0 $100 #10
